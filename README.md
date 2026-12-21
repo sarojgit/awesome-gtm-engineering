@@ -17,6 +17,7 @@ A curated list of Awesome GTM Engineering tools, tutorials, and resources.
 ## Tools
 
 * [Clay](https://www.clay.com/) - The GTM Engineering OS
+* [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents: search, enrich and verify work emails
 
 ### Linkedin Outbound
 
